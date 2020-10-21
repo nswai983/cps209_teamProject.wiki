@@ -1,7 +1,5 @@
 # Overview
-You’ve just signed up for an international 5K race. You’ve competed in various 5Ks and have qualified for this competition. You prepare your best for the tournament, which is composed of various heats and a final. However, not everything is as it seems. As you approach the starting line for your first heat, you find several all-terrain ambulances parked at the starting line. A tournament official tells you that they will be letting the competitors go through the course one at a time. He informs you that, for those who survive the course, their scores will be tallied and the top two will advance. For those that survive? Unbeknownst to you, you have just qualified and signed up for the most brutal survival competition allowed by international law. Sponsors of the game include the Experimental Science Association, the Collision and Auto-Mechanics Union, and Firefighters United. All of these sponsors have contributed to the obstacles for the event. More than running skills will be required for this race!
-
-Welcome to CC-X (Cross-Country Extreme), an adrenaline-pumping running game in which you must avoid traps and hazards before making it to the finish line. Your wits and your willpower will be put to the test as you traverse fields, forests, and unknown lands. If you can survive the level and place in the top two of your heat, you will receive excellent rewards and proceed to the next level. Make too many mistakes, and your life will be forfeit. Race, survive, win -- Cross-Country Extreme!
+***Enter Overview here***
 
 # Game Details
 ## Game Play:
@@ -20,24 +18,30 @@ This program will run on a Windows 10 platform and will have a GUI interface usi
 Sketch of screen
 
 # Features
-C-Level
-High Score Screen
-Help Screen
-Title Screen
-About Screen
-Cheat Mode
-Game Logic
-Levels
-Difficulty
-Basic obstacles
-Basic game play (no animation)
-B-Level
-Game save/load
-Animation and sound
-A-Level
-Combat Capabilities
-Bonus
-Cross platform (Desktop, Mobile)
-Advanced Obstacles
-Back Button
-Character Selection
+## Your project must meet the following requirements for a maximum grade of 85%:
+* Use GitHub to host the source code and documentation (see Team Setup)
+* Meet basic technical requirements
+** Platform: it must run on a Windows 10 platform
+** Tools: it must have a GUI interface built using Java
+Resolution: game should work on 1440x900 display
+Meet basic functionality requirements
+Title Screen: show game title, allow user to select difficulty level and start game, or navigate to the about, help, or high score screens
+About Screen: programmer credits
+Scoring: have a way for the user to achieve a score, and maintain a list of top scorers displayed on a high score screen
+Difficulty Levels: the game should have levels of difficulty; allow the user to set the difficulty level
+Sound Effects: the game should have appropriate sounds
+Cheat mode: critical for testing!
+Help screen: tell the user how to play
+Game save/load: (i.e., saving/loading the game state, in-progress, not just saving the player’s “next level”)
+Design: use good OO design patterns and techniques (esp. Model View separation)
+
+Quality: the application should present a polished appearance
+For a maximum of 100%, your came must feature real-time, continuous action (as opposed to turn-by-turn play).
+
+Additional possibilities to increase your project score include:
+
+Separate game level designer application (if your game has levels)
+Multiple levels (complete one level to progress to the next)
+Easter eggs
+Other ideas - use your creativity
+Keep your ideas realistic. The amount of bonus credit for these enhancements will be determined by both creativity and effort required to implement.
