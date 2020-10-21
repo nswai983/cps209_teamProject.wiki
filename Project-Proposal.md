@@ -1,5 +1,7 @@
 # Overview
-***Enter Overview here***
+The year is 4040. Aliens have become humanity's greatest threat. In order to protect and defend the earth from invasion, the Supreme Chancellor of Humanity Abroad and Under Benevolence (SCHAUB) has united all nations to go forth and destroy the alien threat. Your mission is simple: destroy all aliens on contact. You will wade through space, dodging asteroids and shooting enemy ships, in hopes to end humanity's great threat.
+
+There are outlandish rumors that the alien hive mind can be reasoned with, but earth's greatest scientists and military personnel see these rumors as nothing more than false hope. They warn against any attempts to make contact or make peace.
 
 # Game Details
 ## Game Play:
@@ -18,7 +20,7 @@ This program will run on a Windows 10 platform and will have a GUI interface usi
 Sketch of screen
 
 # Features
-## Your project must meet the following requirements for a maximum grade of 85%:
+## For a maximum grade of 85%:
 ### Use GitHub to host the source code and documentation (see Team Setup)
 ### Meet basic technical requirements
 * Platform: it must run on a Windows 10 platform
