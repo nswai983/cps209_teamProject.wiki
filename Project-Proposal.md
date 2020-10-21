@@ -38,7 +38,7 @@ Sketch of screen
 
 ## For a maximum of 100%, your came must feature real-time, continuous action (as opposed to turn-by-turn play).
 
-## Additional possibilities to increase your project score include:
+### Additional possibilities to increase your project score include:
 * Separate game level designer application (if your game has levels)
 * Multiple levels (complete one level to progress to the next)
 * Easter eggs
