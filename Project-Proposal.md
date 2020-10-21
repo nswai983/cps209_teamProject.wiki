@@ -36,7 +36,8 @@ Sketch of screen
 * Design: use good OO design patterns and techniques (esp. Model View separation)
 * Quality: the application should present a polished appearance
 
-## For a maximum of 100%, your came must feature real-time, continuous action (as opposed to turn-by-turn play).
+## For a maximum of 100%:
+* Real-time, continuous action (as opposed to turn-by-turn play).
 
 ### Additional possibilities to increase your project score include:
 * Separate game level designer application (if your game has levels)
