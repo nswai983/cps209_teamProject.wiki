@@ -19,12 +19,12 @@ Sketch of screen
 
 # Features
 ## Your project must meet the following requirements for a maximum grade of 85%:
-* ### Use GitHub to host the source code and documentation (see Team Setup)
-* Meet basic technical requirements
->* Platform: it must run on a Windows 10 platform
-* ** Tools: it must have a GUI interface built using Java
+### Use GitHub to host the source code and documentation (see Team Setup)
+### Meet basic technical requirements
+* Platform: it must run on a Windows 10 platform
+* Tools: it must have a GUI interface built using Java
 * Resolution: game should work on 1440x900 display
-* Meet basic functionality requirements
+### Meet basic functionality requirements
 * Title Screen: show game title, allow user to select difficulty level and start game, or navigate to the about, help, or high score screens
 * About Screen: programmer credits
 * Scoring: have a way for the user to achieve a score, and maintain a list of top scorers displayed on a high score screen
@@ -34,14 +34,14 @@ Sketch of screen
 * Help screen: tell the user how to play
 * Game save/load: (i.e., saving/loading the game state, in-progress, not just saving the player’s “next level”)
 * Design: use good OO design patterns and techniques (esp. Model View separation)
+* Quality: the application should present a polished appearance
 
-Quality: the application should present a polished appearance
-For a maximum of 100%, your came must feature real-time, continuous action (as opposed to turn-by-turn play).
+## For a maximum of 100%, your came must feature real-time, continuous action (as opposed to turn-by-turn play).
 
-Additional possibilities to increase your project score include:
+## Additional possibilities to increase your project score include:
+* Separate game level designer application (if your game has levels)
+* Multiple levels (complete one level to progress to the next)
+* Easter eggs
+* Other ideas - use your creativity
 
-Separate game level designer application (if your game has levels)
-Multiple levels (complete one level to progress to the next)
-Easter eggs
-Other ideas - use your creativity
-Keep your ideas realistic. The amount of bonus credit for these enhancements will be determined by both creativity and effort required to implement.
+### Keep your ideas realistic. The amount of bonus credit for these enhancements will be determined by both creativity and effort required to implement.
